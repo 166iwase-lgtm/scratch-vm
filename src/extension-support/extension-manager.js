@@ -23,7 +23,11 @@ const builtinExtensions = {
     ev3: () => require('../extensions/scratch3_ev3'),
     makeymakey: () => require('../extensions/scratch3_makeymakey'),
     boost: () => require('../extensions/scratch3_boost'),
-    gdxfor: () => require('../extensions/scratch3_gdx_for')
+    gdxfor: () => require('../extensions/scratch3_gdx_for'),
+    mesh_led: () => require('../extensions/scratch3_meshled'),
+    mesh_brightness: () =>require('../extensions/scratch3_meshbrightness'),
+    mesh_motion_sensor: () =>require('../extensions/scratch3_motion_sensor'),
+    mesh_gpio: () =>require('../extensions/scratch3_meshgpio')
 };
 
 /**
